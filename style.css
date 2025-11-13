@@ -1,0 +1,88 @@
+body {
+  background-color: #000; /* black background */
+  color: white;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+.calculator {
+  background-color: #0b1d39; /* dark blue background */
+  padding: 20px;
+  border-radius: 20px;
+  box-sizing: border-box;
+   border: 2px solid #0b1d39
+  box-shadow: 0 0 20px rgba(255, 255, 255, 0.1);
+  width: 300px;
+}
+
+.display {
+  background-color: black;
+  color: white;
+  font-size: 2em;
+  padding: 15px;
+  border: none;
+  width: 100%;
+  text-align: right;
+  border-radius: 8px;
+  margin-bottom: 15px;
+}
+
+.buttons {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 10px;
+}
+
+button {
+  background-color: #132b52; /* slightly lighter dark blue */
+  border: none;
+  color: white;
+  padding: 15px;
+  font-size: 1.2em;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+button:hover {
+  background-color: #1d3e70;
+}
+
+button.operator {
+  background-color: #00509e; /* dark blue operator color */
+}
+
+button.operator:hover {
+  background-color: #0066cc;
+}
+
+button.equal {
+  background-color: white;
+  color: #0b1d39;
+  font-weight: bold;
+}
+button.delete {
+  background-color: #ff9933;
+  color: white;
+}
+
+button.delete:hover {
+  background-color: #ffaa55;
+}
+
+
+button.equal:hover {
+  background-color: #e0e0e0;
+}
+
+button.clear {
+  background-color: #ff4d4d;
+  color: white;
+}
+
+button.clear:hover {
+  background-color: #ff6666;
+}
